@@ -1,0 +1,39 @@
+.DS_Store
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.env
+.venv
+venv/
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml
+
+# 项目特定
+output/
+*.docx
+*.pdf
+*.xlsx
+!examples/**/*.xlsx
+temp/
+tmp/
+
+# 数据文件（示例除外）
+data/*.csv
+data/*.json
+!examples/**/data/*
+
+# 配置文件（个人配置）
+config.local.yaml
+.env.local

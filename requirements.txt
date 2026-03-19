@@ -1,0 +1,30 @@
+# 项目依赖
+# 核心依赖
+jinja2>=3.0.0
+pyyaml>=5.4.0
+pandas>=1.3.0
+numpy>=1.21.0
+
+# 文档生成
+python-docx>=0.8.11
+markdown>=3.3.0
+weasyprint>=54.0  # PDF生成
+
+# 图表生成
+matplotlib>=3.4.0
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# 数据支持
+openpyxl>=3.0.0  # Excel
+requests>=2.25.0  # API
+
+# 飞书集成（可选）
+# feishu-api-sdk
+
+# 开发依赖
+pytest>=6.2.0
+pytest-cov>=2.12.0
+black>=21.0
+flake8>=3.9.0
+mypy>=0.910
